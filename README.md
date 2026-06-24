@@ -65,7 +65,7 @@ This is a teaching demo with fake logs.
 Do not upload real production logs to external AI tools unless your company has approved it.
 
 ## Connect With Me
-
+- ** Watch the video** : https://youtu.be/_PbtLSTiPZ4
 - **YouTube**: [Subscribe to @learnwithdevopsengineer](https://www.youtube.com/@learnwithdevopsengineer)
 - **Project Video**: [Safe AI Log Investigator Demo](https://youtu.be/_PbtLSTiPZ4)
 - **Newsletter**: [Subscribe to LearnWithDevOpsEngineer](https://learnwithdevopsengineer.beehiiv.com/)
