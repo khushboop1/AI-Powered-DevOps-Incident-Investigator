@@ -6,3 +6,5 @@ venv/
 reports/*.md
 logs/*.log
 .env
+qdrant_data/
+qdrant_data/

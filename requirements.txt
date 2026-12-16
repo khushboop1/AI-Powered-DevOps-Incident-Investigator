@@ -2,3 +2,4 @@
 # Python 3.10+ recommended.
 groq
 python-dotenv
+qdrant-client[fastembed]>=1.20,<2
